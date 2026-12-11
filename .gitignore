@@ -1,0 +1,29 @@
+# STM32CubeIDE workspace and build output
+.metadata/
+**/Debug/
+**/Release/
+*.launch
+**/.settings/
+
+# Build artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# Scratch projects not part of the bootloader
+test_blink v1/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
